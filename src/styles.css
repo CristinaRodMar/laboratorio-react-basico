@@ -1,0 +1,252 @@
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    }
+
+    body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #334155;
+    font-size: 17px;
+    }
+
+    /* Contenedor general */
+    .page-container {
+    width: 100%;
+    max-width: 1000px;
+    margin: 3rem auto;
+    padding: 1.5rem;
+    }
+
+    /* == Login Page == */
+    .login-form {
+    background: white;
+    padding: 4rem 3rem;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    max-width: 480px;
+    margin: 0 auto;
+    }
+
+    .login-form h2 {
+    margin-bottom: 3rem;
+    font-size: 2.6rem;
+    color: #1e293b;
+    }
+
+    .login-form div {
+    margin-bottom: 2rem;
+    }
+
+    .login-form label {
+    display: block;
+    margin-bottom: 0.8rem;
+    font-weight: 600;
+    font-size: 1.1rem;
+    color: #475569;
+    }
+
+    .login-form input {
+    width: 100%;
+    padding: 1.3rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    font-size: 1.2rem;
+    transition: all 0.3s ease;
+    }
+
+    .login-form input:focus {
+    outline: none;
+    border-color: #64748b;
+    box-shadow: 0 0 0 5px rgba(100, 116, 139, 0.15);
+    }
+
+    .login-form button {
+    width: 100%;
+    padding: 1.4rem;
+    background: #64748b;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 1.3rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    }
+
+    .login-form button:hover {
+    background: #475569;
+    }
+
+    /* == INPUT DE BÚSQUEDA == */
+    .search-input {
+    width: 100%;
+    max-width: 600px;
+    margin: 3rem auto;
+    display: block;
+    padding: 1.4rem 1.6rem;
+    font-size: 1.3rem;
+    background: white;
+    border: 1px solid #cbd5e1;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+    transition: all 0.3s ease;
+    }
+
+    .search-input:focus {
+    outline: none;
+    border-color: #64748b;
+    box-shadow: 0 0 0 5px rgba(100, 116, 139, 0.15), 0 10px 30px rgba(0, 0, 0, 0.1);
+    transform: translateY(-3px);
+    }
+
+    .search-input::placeholder {
+    color: #94a3b8;
+    font-weight: 500;
+    font-size: 1.2rem;
+    }
+
+    /* == List Page == */
+    .list-user-list-container {
+    background: white;
+    padding: 3rem;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    margin-top: 2.5rem;
+    overflow-x: auto;
+    display: grid;
+    grid-template-columns: 140px 140px 1fr;
+    gap: 2rem 3rem;
+    align-items: center;
+    }
+
+    .list-header {
+    font-weight: 700;
+    color: #475569;
+    font-size: 1.3rem;
+    padding-bottom: 1rem;
+    border-bottom: 4px solid #e2e8f0;
+    }
+
+    .list-user-list-container img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #e2e8f0;
+    transition: transform 0.4s ease;
+    }
+
+    .list-user-list-container img:hover {
+    transform: scale(1.15);
+    }
+
+    .list-user-list-container a {
+    color: #64748b;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.4rem;
+    transition: color 0.3s ease;
+    }
+
+    .list-user-list-container a:hover {
+    color: #475569;
+    text-decoration: underline;
+    }
+
+    /* == Detail Page - Tarjeta más compacta == */
+    .detail-container {
+    background: white;
+    padding: 2.5rem;            
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    max-width: 500px;           
+    margin: 3rem auto;          
+    }
+
+    .detail-container h2 {
+    margin-bottom: 1.5rem;      
+    font-size: 2.2rem;          
+    color: #1e293b;
+    }
+
+    .detail-container h3 {
+    margin: 2rem 0 1.5rem;      
+    font-size: 2rem;            
+    color: #475569;
+    font-weight: 600;
+    }
+
+    .detail-container a {
+    display: inline-block;
+    margin-top: 2rem;           
+    padding: 1rem 2.5rem;       
+    background: #64748b;
+    color: white;
+    text-decoration: none;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 1.2rem;          
+    transition: background 0.3s ease, transform 0.2s ease;
+    }
+
+    .detail-container a:hover {
+    background: #475569;
+    transform: translateY(-3px);
+    }
+
+    @media (max-width: 768px) {
+    .list-user-list-container {
+        grid-template-columns: 100px 120px 1fr;
+        gap: 1.5rem;
+        padding: 2rem;
+    }
+
+    .list-user-list-container img {
+        width: 100px;
+        height: 100px;
+    }
+
+    .page-container {
+        padding: 1rem;
+        margin: 1.5rem auto;
+    }
+
+    .login-form,
+    .detail-container {
+        padding: 2rem 1.5rem;
+        margin: 2rem auto;
+        max-width: 90%;
+    }
+
+    .search-input {
+        margin: 2rem auto;
+        padding: 1.2rem 1.4rem;
+        font-size: 1.2rem;
+        max-width: 90%;
+    }
+
+    .search-input::placeholder {
+        font-size: 1.1rem;
+    }
+
+    .detail-container h2 {
+        font-size: 2rem;
+    }
+
+    .detail-container h3 {
+        font-size: 1.8rem;
+    }
+
+    .detail-container a {
+        padding: 1rem 2rem;
+        font-size: 1.1rem;
+    }
+    }
