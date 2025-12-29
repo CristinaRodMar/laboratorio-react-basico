@@ -84,11 +84,11 @@
     background: #475569;
     }
 
-    /* == INPUT DE BÚSQUEDA == */
+    /* == Input de búsqueda general == */
     .search-input {
     width: 100%;
     max-width: 600px;
-    margin: 3rem auto;
+    margin: 2rem auto;
     display: block;
     padding: 1.4rem 1.6rem;
     font-size: 1.3rem;
@@ -110,6 +110,75 @@
     color: #94a3b8;
     font-weight: 500;
     font-size: 1.2rem;
+    }
+
+    /* == Botones principales (reutilizables) == */
+    .btn-primary {
+    padding: 1rem 2.5rem;
+    background: #64748b;
+    color: white;
+    border: none;
+    border-radius: 16px;
+    font-weight: 600;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 15px rgba(100, 116, 139, 0.2);
+    min-height: 56px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+    }
+
+    .btn-primary:hover:not(:disabled) {
+    background: #475569;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(100, 116, 139, 0.3);
+    }
+
+    .btn-primary:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    }
+
+    /* == Buscador de organización == */
+    .org-search-container {
+    text-align: center;
+    margin: 3rem 0 2rem;
+    }
+
+    .org-search-form {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    justify-content: center;
+    max-width: 720px;
+    margin: 0 auto;
+    }
+
+    .org-search-input {
+    flex: 1;
+    max-width: 450px;
+    min-width: 280px;
+    padding: 1.2rem 1.6rem;
+    font-size: 1.2rem;
+    }
+
+    /* == Título de la organización == */
+    .org-title {
+    text-align: center;
+    margin: 2rem 0 3rem;
+    font-size: 2.6rem;
+    color: #1e293b;
+    }
+
+    .org-title strong {
+    text-transform: capitalize;
+    color: #64748b;
+    font-weight: 700;
     }
 
     /* == List Page == */
@@ -160,93 +229,133 @@
     text-decoration: underline;
     }
 
-    /* == Detail Page - Tarjeta más compacta == */
+    /* == Paginación == */
+    .pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-top: 3rem;
+    flex-wrap: wrap;
+    }
+
+    .pagination button {
+    min-width: 48px;
+    height: 48px;
+    padding: 0 16px;
+    background: white;
+    color: #475569;
+    border: 2px solid #cbd5e1;
+    border-radius: 14px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    }
+
+    .pagination button:hover:not(:disabled) {
+    background: #f1f5f9;
+    border-color: #64748b;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    .pagination button.active {
+    background: #64748b;
+    color: white;
+    border-color: #64748b;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(100, 116, 139, 0.3);
+    }
+
+    .pagination button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+    }
+
+    /* == Mensajes de estado == */
+    .status-message {
+    text-align: center;
+    padding: 4rem 2rem;
+    font-size: 1.4rem;
+    border-radius: 16px;
+    margin: 2rem 0;
+    }
+
+    .loading-message {
+    color: #64748b;
+    background: rgba(100, 116, 139, 0.08);
+    }
+
+    .error-message {
+    color: #dc2626;
+    background: #fee2e2;
+    border: 1px solid #fecaca;
+    }
+
+    .empty-message {
+    color: #94a3b8;
+    background: #f8fafc;
+    border: 1px dashed #cbd5e1;
+    }
+
+    .no-results-message {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 3rem;
+    color: #94a3b8;
+    }
+
+    /* == Info de resultados == */
+    .results-info {
+    text-align: center;
+    margin: 2rem 0 1rem;
+    color: #64748b;
+    font-size: 1.1rem;
+    font-weight: 500;
+    }
+
+    /* == Detail Page == */
     .detail-container {
     background: white;
-    padding: 2.5rem;            
+    padding: 2.5rem;
     border-radius: 20px;
     box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
     text-align: center;
-    max-width: 500px;           
-    margin: 3rem auto;          
+    max-width: 500px;
+    margin: 3rem auto;
     }
 
     .detail-container h2 {
-    margin-bottom: 1.5rem;      
-    font-size: 2.2rem;          
+    margin-bottom: 1.5rem;
+    font-size: 2.2rem;
     color: #1e293b;
     }
 
     .detail-container h3 {
-    margin: 2rem 0 1.5rem;      
-    font-size: 2rem;            
+    margin: 2rem 0 1.5rem;
+    font-size: 2rem;
     color: #475569;
     font-weight: 600;
     }
 
     .detail-container a {
     display: inline-block;
-    margin-top: 2rem;           
-    padding: 1rem 2.5rem;       
+    margin-top: 2rem;
+    padding: 1rem 2.5rem;
     background: #64748b;
     color: white;
     text-decoration: none;
     border-radius: 12px;
     font-weight: 600;
-    font-size: 1.2rem;          
+    font-size: 1.2rem;
     transition: background 0.3s ease, transform 0.2s ease;
     }
 
     .detail-container a:hover {
     background: #475569;
     transform: translateY(-3px);
-    }
-
-    @media (max-width: 768px) {
-    .list-user-list-container {
-        grid-template-columns: 100px 120px 1fr;
-        gap: 1.5rem;
-        padding: 2rem;
-    }
-
-    .list-user-list-container img {
-        width: 100px;
-        height: 100px;
-    }
-
-    .page-container {
-        padding: 1rem;
-        margin: 1.5rem auto;
-    }
-
-    .login-form,
-    .detail-container {
-        padding: 2rem 1.5rem;
-        margin: 2rem auto;
-        max-width: 90%;
-    }
-
-    .search-input {
-        margin: 2rem auto;
-        padding: 1.2rem 1.4rem;
-        font-size: 1.2rem;
-        max-width: 90%;
-    }
-
-    .search-input::placeholder {
-        font-size: 1.1rem;
-    }
-
-    .detail-container h2 {
-        font-size: 2rem;
-    }
-
-    .detail-container h3 {
-        font-size: 1.8rem;
-    }
-
-    .detail-container a {
-        padding: 1rem 2rem;
-        font-size: 1.1rem;
-    }
     }
